@@ -1,0 +1,334 @@
+body {
+    margin: 0;
+}
+
+header {
+    padding: 10px 40px;
+    background-color: green;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 160px;
+    overflow: visible;
+}
+
+.header p{
+    padding: 5px;
+    font-size: 24px;
+    color: black;
+    font-weight: bold;
+    font-family: brush script MT;
+    background-color: lightgreen;
+    border: 1px solid black;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+
+
+.logo {
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    order: 1;
+    margin-left: 130px ;
+    z-index: 10;
+}
+
+.logo img {
+    max-height: 150px;
+    width: auto;
+    object-fit: contain;
+}
+
+.header nav{
+order: 2;
+}
+
+.header nav a{
+ padding: 5px;
+    font-size: 24px;
+    color: black;
+    font-weight: bold;
+    font-family: brush script MT;
+    background-color: lightgreen;
+    border: 1px solid black;
+    border-radius: 10px;
+    justify-content: center;
+    
+}
+
+.header nav a:hover {
+    background-color: black;
+    color: lightgreen;
+}
+
+.header nav a:active {
+    color: white;
+    background-color: black;
+}
+
+section {
+    padding: 0;
+    margin: 0;  
+    width: 100%;
+}
+.section-bg {
+    position: relative;
+    background:  linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('PASTA.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 800px;
+    
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.section h1 {
+font-size: 60px;
+font-family:'trebuchet MS';
+font-weight: bold;
+text-decoration: underline;
+}
+
+.section h2 {
+font-size: 24px;
+font-family:'Verdana';   
+text-shadow: 20px black; 
+}
+
+
+.section-cta a {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    padding: 5px;
+    font-size: 24px;
+    color: black;
+    font-weight: bold;
+    font-family: brush script MT;
+    background-color: lightgreen;
+    border: 1px solid black;
+    border-radius: 10px;
+    justify-content: center;
+    
+}
+
+.section-cta a:hover {
+   background-color: black;
+    color: lightgreen;
+}
+
+.section-cta a:active {
+    color: white;
+    background-color: black;
+}
+
+/* Title for the section */
+.background-box{
+    background-color: darkred;
+max-width: 1000px;
+margin: 40px auto;
+padding: 30px;
+border-radius: 30px;
+
+
+}
+.featured-title {
+    font-family: 'Trebuchet MS', sans-serif;
+    color: green;
+    font-weight: bold;
+    font-size: 40;
+    font-style: italic;
+    text-align: center;
+    background-color: white;
+    border: solid 2px black;
+    border-radius: 40px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+    
+}
+
+.pasta-row {
+    max-width: 900px;
+    margin: 0 auto;   
+}
+
+.row.g-4 {
+    --bs-gutter-x: 1.5rem;
+}
+
+.row.justify-content-center {
+    display: flex;
+    justify-content: center; /* Centers the columns within the row */
+    margin: 0 auto;
+    max-width: 1000px;
+}
+.pasta-card {
+    background-color: lightgreen !important; 
+    border: 2px solid black !important;
+    border-radius: 15px !important;
+    overflow: hidden; 
+    transition: transform 0.3s ease;
+    margin-bottom: 20px;
+    max-width: 250px;
+    margin: 0 auto 20px auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.pasta-card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+
+.card-body {
+    padding: 10px;
+    position: relative;
+}
+
+.pasta-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.pasta-card .card-title {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.pasta-card .card-text{
+     font-family: 'Brush Script MT', cursive;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Customizing the Card Button */
+.pasta-btn {
+    background-color: green !important;
+    color: white !important;
+    border: 1px solid black !important;
+    font-weight: bold;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    padding: 5px;
+}
+
+.pasta-btn:hover {
+    background-color: black !important;
+    color: lightgreen !important;
+}
+
+.footer {
+    background-color: green;
+    padding-bottom: 40px;
+    border-top: 1px solid #eeeeee;
+    width: 100%;
+}
+
+.footer-logo {
+    height: 80px;
+    width: auto;
+}
+
+.footer h4 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer h6 {
+    color: grey;
+    margin-bottom: 5px;
+}
+
+.socialogo {
+   width: 40px;               
+    height: 40px;              
+    border-radius: 50%;       
+    border: 1px solid #ccc;    
+    overflow: hidden;        
+    display: flex;           
+    justify-content: center;
+    align-items: center;
+}
+
+.socialogo img {
+    background-color: white;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+.terms a {
+ font-size: 24px;
+color: black;
+font-family: brush script MT;
+margin-left: 40px;
+}
+
+.terms a:hover {
+ color: white;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap; 
+        height: auto; 
+        padding: 15px 10px;
+        gap: 10px;
+    }
+
+    .logo {
+        order: 1; 
+        height: auto;
+        margin-bottom: 10px;
+        margin-right: 130px;
+    }
+
+    .logo img {
+        height: 100px; 
+        width: auto;
+    }
+
+    .header p {
+        order: 2; 
+        font-size: 18px;
+    }
+
+    .header nav {
+        order: 3;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap; 
+        gap: 8px;
+    }
+    
+    .header nav a {
+        font-size: 27px; 
+        padding: 4px 8px;
+    }
+
+    .section h1 {
+        font-size: 48px;
+    }
+
+    .section h2 {
+        font-size: 28px;
+        padding: 10px;
+        justify-content: left;
+    }
+}
